@@ -94,7 +94,9 @@ export default function App() {
   const name = "Aravind Shiju";
 
   useEffect(() => {
-    const handlePageLoad = () => setSplashExit(true);
+    const handlePageLoad = () => {
+      setTimeout(() => setSplashExit(true), 2000);
+    };
 
     if (document.readyState === 'complete') {
       handlePageLoad();

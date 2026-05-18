@@ -43,18 +43,23 @@ export const StarBackground: React.FC = () => {
         this.color = colors[Math.floor(Math.random() * colors.length)];
       }
 
-      update(width: number, height: number) {
+      update(width: number, height: number, isMobile: boolean) {
         this.x += this.speedX;
         this.y += this.speedY;
 
+        // Reduce brightness on mobile for better readability
+        const opacityRange = isMobile ? 0.12 : 0.75;
+        const minOpacity = isMobile ? 0.02 : 0.25;
+        const flareMax = isMobile ? 0.15 : 0.95;
+
         // Phase-based twinkle for smoother, more noticeable variation
         this.twinklePhase += this.twinkleSpeed;
-        this.opacity = 0.25 + 0.75 * Math.abs(Math.sin(this.twinklePhase + this.phase));
+        this.opacity = minOpacity + opacityRange * Math.abs(Math.sin(this.twinklePhase + this.phase));
 
         // Occasional quick flare to draw attention
         if (this.flareTimer > 0) {
           this.flareTimer -= 1;
-          this.opacity = Math.max(this.opacity, 0.95);
+          this.opacity = Math.max(this.opacity, flareMax);
         } else if (Math.random() < 0.0006) {
           this.flareTimer = 18; // frames of bright flare
         }
@@ -84,10 +89,12 @@ export const StarBackground: React.FC = () => {
       stars = Array.from({ length: 600 }, () => new Star(canvas.width, canvas.height));
     };
 
+    const isMobile = window.innerWidth < 768;
+
     const animate = () => {
       ctx.clearRect(0, 0, canvas.width, canvas.height);
       stars.forEach(star => {
-        star.update(canvas.width, canvas.height);
+        star.update(canvas.width, canvas.height, isMobile);
         star.draw(ctx);
       });
       animationFrameId = requestAnimationFrame(animate);
