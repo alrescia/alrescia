@@ -1,0 +1,8 @@
+{
+  "name": "Alrescia",
+  "description": "Professional starry portfolio of Aravind Shiju, inspired by the Alrescha star in the Pisces constellation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
