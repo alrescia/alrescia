@@ -337,7 +337,7 @@ export default function App() {
                 Let's Build <span className="italic">Together</span>.
               </h2>
               <div id="contact-links" className="flex flex-wrap justify-center gap-6 text-sm uppercase tracking-[0.3em] text-white/40">
-                <a href="mailto:aravindshiju7@gmail.com" className="bg-white/[0.04] hover:bg-white/[0.08] text-white px-6 py-3 rounded-xl flex items-center gap-3 border border-white/5 transition-all duration-300">
+                <a href="mailto:alresciatech@gmail.com" className="bg-white/[0.04] hover:bg-white/[0.08] text-white px-6 py-3 rounded-xl flex items-center gap-3 border border-white/5 transition-all duration-300">
                   <Mail className="w-4 h-4" /> Email
                 </a>
                 <a href="https://www.linkedin.com/in/aravind-shiju-42bb94335/" target="_blank" rel="noreferrer" className="bg-white/[0.04] hover:bg-white/[0.08] text-white px-6 py-3 rounded-xl flex items-center gap-3 border border-white/5 transition-all duration-300">
