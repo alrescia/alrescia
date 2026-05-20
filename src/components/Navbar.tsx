@@ -25,10 +25,15 @@ export const Navbar: React.FC = () => {
         <a href="#contact" className="hover:text-gold-gradient transition-all duration-300">Contact</a>
       </div>
       <div id="nav-cta" className="flex items-center">
-        <button className="px-3 py-2 sm:px-4 sm:py-2 border border-brand/20 rounded-full text-[8px] sm:text-[9px] md:text-[10px] uppercase tracking-[0.2em] text-brand hover:bg-brand hover:text-black transition-all duration-500">
-          Buy Me A Coffee
-        </button>
-      </div>
+  <a 
+    href="https://ko-fi.com/alrescia"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="px-3 py-2 sm:px-4 sm:py-2 border border-brand/20 rounded-full text-[8px] sm:text-[9px] md:text-[10px] uppercase tracking-[0.2em] text-brand hover:bg-brand hover:text-black transition-all duration-500 inline-block text-center"
+  >
+    Buy Me A Coffee
+  </a>
+</div>
     </motion.nav>
   );
 };
