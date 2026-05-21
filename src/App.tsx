@@ -56,7 +56,7 @@ const projects = [
     description: "A community platform that allows students to share anonymous school gossip, utilizing AI-driven moderation to filter content before automatically cross-posting to Instagram.",
     tags: ["Gossip", "Community"],
     category: "Media",
-    url: ""
+    url: "https://iestea.netlify.app"
   },
   {
     id: 7,
