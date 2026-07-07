@@ -16,14 +16,14 @@ const projects = [
     description: "AR Matrix FZC LLC is a UAE-based IT solutions company delivering reliable, innovative and scalable technology services across multiple industries.",
     tags: ["Industrial", "Next.js", "UI/UX"],
     category: "Professional",
-    url: "https://portfolio-ar-snowy.vercel.app/"
+    url: "https://www.armatrixglobal.com/"
   },
   {
     id: 2,
     title: "Rêvance Photobooth",
     description: "An interactive photobooth capturing 5 photos every 3 seconds into a vertical strip with custom filters and borders.",
     tags: ["Interactive", "Photobooth", "UI/UX"],
-    category: "Creative",
+    category: "Interactive",
     url: "https://revance.netlify.app"
   },
   {
